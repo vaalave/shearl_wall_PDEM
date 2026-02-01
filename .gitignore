@@ -1,0 +1,19 @@
+# 数据文件
+*.txt
+*.log
+*.csv
+*.mat
+*.xlsx
+
+# Python缓存
+__pycache__/
+*.pyc
+
+# MATLAB临时文件
+*.asv
+
+# 结果文件夹
+Results_*/
+
+# 历史存档
+历史存档/
